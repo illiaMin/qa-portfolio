@@ -68,5 +68,23 @@
 
 \- Exhaustive testing is impossible for most non-trivial systems.
 
+## Day 2 — Test Checklist
+
+
+
+| Term | Definition |
+
+|---|---|
+
+| Checklist | A list of checks used to verify specific aspects of a software product. |
+
+| Test Case | A documented set of preconditions, inputs, actions, and expected results for a specific test. |
+
+| Test Coverage | The degree to which specified elements of a system are covered by testing. |
+
+| Not Run | A status indicating that a test has not yet been executed. |
+
+| Combinatorial Testing | A testing approach based on combinations of input parameters or conditions. |
+
 
 
